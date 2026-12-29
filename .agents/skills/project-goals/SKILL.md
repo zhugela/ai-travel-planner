@@ -21,4 +21,5 @@ description: AI Travel Planner 的项目北极星与各子系统可验证过线�
 | **工具调用与安全** | `src/main/java/.../tools/` | ① 9 个工具输入校验完整；② 危险工具默认关闭且白名单单测覆盖；③ 无硬编码密钥 |
 | **RAG 与记忆** | `rag/`、`service/`、`chatmemory/` | ① `/travel/rag-chat` 可独立于 Agent 评测；② 固定评测集可输出基线 vs 重排/优化前后的原始命中率数据；③ 会话重启可恢复 |
 | **SSE 流式接口** | `controller/AgentController.java`、`AiController.java` | ① 请求线程立即释放；② 客户端断开/超时/异常均正确触发清理；③ 与 `API_CONTRACT.md` 事件结构一致 |
+| **Vue 3 前端交互** | `frontend/` | ① `npm run build` 退出码 0；② 与 `:8123` SSE 流式事件（`step/tool/loop/error/done`）联调正常；③ 无 `v-html` XSS 风险；④ 与 `FRONTEND_SPEC.md` 一致 |
 | **测试与交付** | `src/test/`、`Dockerfile`、`scripts/` | ① 自动化测试全绿且 `>= 2` 条变异验证可检出；② 不破坏现有 26 个测试文件；③ 无 `.env` 或密钥泄露进 Git |

@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+
+# Claude Code 本地配置(含本机绝对路径,不入库)
+.claude/settings.local.json
+.claude/launch.json

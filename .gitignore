@@ -57,5 +57,6 @@ askhuman-pending.md
 ### 个人资料(不入库) ###
 *.pdf
 
-### 旧存根前端(真正的前端在 D:\code2\ai-travel-planner-frontend) ###
-/frontend/
+### Vue 3 前端依赖与构建产物 ###
+frontend/node_modules/
+frontend/dist/
